@@ -399,6 +399,26 @@ export const Dashboard = () => {
         <MenuItem value={JSON.stringify({ start: new Date(2026, 6).getTime(), end: new Date(2027, 0).getTime() })}>H2 2026</MenuItem>
         <MenuItem value={JSON.stringify({ start: new Date(2026, 0).getTime(), end: new Date(2027, 0).getTime() })}>2026</MenuItem>
         <MenuItem value={JSON.stringify({ start: new Date(2025, 6).getTime(), end: new Date(2026, 6).getTime() })}>FY 2026</MenuItem>
+        <MenuItem value={JSON.stringify({ start: new Date(2027, 0).getTime(), end: new Date(2027, 1).getTime() })}>January 2027</MenuItem>
+        <MenuItem value={JSON.stringify({ start: new Date(2027, 1).getTime(), end: new Date(2027, 2).getTime() })}>February 2027</MenuItem>
+        <MenuItem value={JSON.stringify({ start: new Date(2027, 2).getTime(), end: new Date(2027, 3).getTime() })}>March 2027</MenuItem>
+        <MenuItem value={JSON.stringify({ start: new Date(2027, 3).getTime(), end: new Date(2027, 4).getTime() })}>April 2027</MenuItem>
+        <MenuItem value={JSON.stringify({ start: new Date(2027, 4).getTime(), end: new Date(2027, 5).getTime() })}>May 2027</MenuItem>
+        <MenuItem value={JSON.stringify({ start: new Date(2027, 5).getTime(), end: new Date(2027, 6).getTime() })}>June 2027</MenuItem>
+        <MenuItem value={JSON.stringify({ start: new Date(2027, 6).getTime(), end: new Date(2027, 7).getTime() })}>July 2027</MenuItem>
+        <MenuItem value={JSON.stringify({ start: new Date(2027, 7).getTime(), end: new Date(2027, 8).getTime() })}>August 2027</MenuItem>
+        <MenuItem value={JSON.stringify({ start: new Date(2027, 8).getTime(), end: new Date(2027, 9).getTime() })}>September 2027</MenuItem>
+        <MenuItem value={JSON.stringify({ start: new Date(2027, 9).getTime(), end: new Date(2027, 10).getTime() })}>October 2027</MenuItem>
+        <MenuItem value={JSON.stringify({ start: new Date(2027, 10).getTime(), end: new Date(2027, 11).getTime() })}>November 2027</MenuItem>
+        <MenuItem value={JSON.stringify({ start: new Date(2027, 11).getTime(), end: new Date(2028, 0).getTime() })}>December 2027</MenuItem>
+        <MenuItem value={JSON.stringify({ start: new Date(2027, 0).getTime(), end: new Date(2027, 3).getTime() })}>Q1 2027</MenuItem>
+        <MenuItem value={JSON.stringify({ start: new Date(2027, 3).getTime(), end: new Date(2027, 6).getTime() })}>Q2 2027</MenuItem>
+        <MenuItem value={JSON.stringify({ start: new Date(2027, 6).getTime(), end: new Date(2027, 9).getTime() })}>Q3 2027</MenuItem>
+        <MenuItem value={JSON.stringify({ start: new Date(2027, 9).getTime(), end: new Date(2028, 0).getTime() })}>Q4 2027</MenuItem>
+        <MenuItem value={JSON.stringify({ start: new Date(2027, 0).getTime(), end: new Date(2027, 6).getTime() })}>H1 2027</MenuItem>
+        <MenuItem value={JSON.stringify({ start: new Date(2027, 6).getTime(), end: new Date(2028, 0).getTime() })}>H2 2027</MenuItem>
+        <MenuItem value={JSON.stringify({ start: new Date(2027, 0).getTime(), end: new Date(2028, 0).getTime() })}>2027</MenuItem>
+        <MenuItem value={JSON.stringify({ start: new Date(2026, 6).getTime(), end: new Date(2027, 6).getTime() })}>FY 2027</MenuItem>
       </Select>
       Duration
 
